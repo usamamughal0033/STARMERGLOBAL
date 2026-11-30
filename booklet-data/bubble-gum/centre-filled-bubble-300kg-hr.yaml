@@ -126,7 +126,7 @@ machines:
     inverter: 2 HP
     extra: Overflow system to recycle liquid/chocolate
     powerLoad: 3.2 hp
-- name: Rope Sizer (5 Stages)
+- name: Rope Sizer
   model: SEW-212
   function: >-
     Accurately reduces and calibrates the candy rope diameter through five sizing

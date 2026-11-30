@@ -181,14 +181,14 @@ const CATEGORY_GALLERY = {
   'bubble-gum': [
     ['render-01.jpg', 'Ball Gum'],
     ['render-02.jpg', 'Bazooka Bubble Gum'],
-    ['render-03.jpg', 'Centre-Filled Bubble Gum'],
-    ['render-04.jpg', 'Pop Bubble'],
+    ['centre-filled-bubble-gum.jpg', 'Centre-Filled Bubble Gum'],
+    ['pop-bubble-pillow-wrap.jpg', 'Pop Bubble Pillow Wrap'],
     ['render-05.jpg', 'Coated Pellet Gum'],
   ],
   'chew-toffee': [
     ['render-00-main.jpg', 'Chews & Toffees'],
     ['render-01.jpg', 'Caramel & Chocolate Toffee'],
-    ['render-02.jpg', 'Chew Stick Lollipop'],
+    ['chew-stick-lollipop.jpg', 'Chew Stick Lollipop'],
     ['render-03.jpg', 'Wrapped Fruit Chew'],
     ['render-04.jpg', 'Fudge'],
     ['render-05.jpg', 'Wrapped Toffee'],

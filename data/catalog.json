@@ -4,7 +4,7 @@
       "id": "bubble-gum",
       "label": "Bubble Gum Production",
       "slug": "bubble-gum",
-      "color": "#9D174D",
+      "color": "#BE185D",
       "accentColor": "#EC4899",
       "description": "",
       "lines": [
@@ -254,7 +254,7 @@
               "name": "Single Step Cooling Conveyor",
               "function": "High-performance precision cooling conveyor for a wide range of ball and cylindrical pieces, retaining their original shape and quality.",
               "description": "White food-grade belt on a heavy 14 gauge M.S pipe structure, fully covered with stainless steel sheet, with 3-fan air system and variable inverter speed control.",
-              "image": "assets/images/coming-soon.svg",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Ball Gum Complete line_/Rest Conveyor For Bubble Line.jpg",
               "specs": {
                 "modelNumber": "SEW-809",
                 "function": "All types of bubble gum",
@@ -724,7 +724,7 @@
               "name": "Single Step Cooling Conveyor",
               "function": "High-performance precision cooling conveyor for a wide range of ball and cylindrical pieces, retaining their original shape and quality.",
               "description": "White food-grade belt on a heavy 14g M.S pipe structure with double-jacketed duct, thermopore insulation, 2 hp motor and inverter.",
-              "image": "assets/images/coming-soon.svg",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Bazuka Bubble Gum Line_/Rest Conveyor For Bubble Line.jpg",
               "specs": {
                 "modelNumber": "SEW-809",
                 "conveyor": "3 ft x 20 ft",
@@ -1086,7 +1086,7 @@
               "machineNumber": "BG-L003-M08",
               "model": "SEW-212",
               "orderInLine": 8,
-              "name": "Rope Sizer (5 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy rope diameter through five sizing stages for uniform thickness before forming.",
               "description": "Horizontal 5-stage rope sizer (4 horizontal + 1 vertical) with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors.",
               "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Rope Sizer.jpg",
@@ -1116,18 +1116,18 @@
                 {
                   "id": "BG-L003-M08-D01",
                   "partNumber": "BG-L003-M08-D01",
-                  "name": "Rope Sizer (5 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "BG-L003-M08-P01",
                   "partNumber": "BG-L003-M08-P01",
-                  "name": "Rope Sizer (5 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -1702,7 +1702,7 @@
               "machineNumber": "BG-L004-M08",
               "model": "SEW-212",
               "orderInLine": 8,
-              "name": "Rope Sizer (5 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy rope diameter through five sizing stages for uniform thickness before forming.",
               "description": "Horizontal 5-stage rope sizer (4 horizontal + 1 vertical) with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors.",
               "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 600kg_hr/Rope Sizer.jpg",
@@ -1732,18 +1732,18 @@
                 {
                   "id": "BG-L004-M08-D01",
                   "partNumber": "BG-L004-M08-D01",
-                  "name": "Rope Sizer (5 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "BG-L004-M08-P01",
                   "partNumber": "BG-L004-M08-P01",
-                  "name": "Rope Sizer (5 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -2688,8 +2688,8 @@
       "id": "chew-toffee",
       "label": "Chew & Toffee Production",
       "slug": "chew-toffee",
-      "color": "#7C2D12",
-      "accentColor": "#EA580C",
+      "color": "#92400E",
+      "accentColor": "#D97706",
       "description": "",
       "lines": [
         {
@@ -3659,7 +3659,7 @@
               "name": "Cut & Stick Wrapping Machine",
               "function": "High-speed cut-and-fold stick wrapping machine for lollipops. Integrated cutting and fold-wrapping deliver uniform, premium packaging, with double-reel inner/outer film feeding, eye-mark photocell detection and inverter speed control for tight, hygienic, export-grade wrapping.",
               "description": "Cut & fold stick wrapper with double reel system, advanced photocell sensor, 2 HP inverter drive and 2 HP HECO main motor on a heavy-duty industrial frame.",
-              "image": "assets/images/coming-soon.svg",
+              "image": "assets/STARMER/_plated/CHEW & TOFFEE/Fudge Complete Line_/Cut & Fold Wrapping Machine.jpg",
               "specs": {
                 "output": "Up to 300 pieces per minute",
                 "wrappingTechnology": "Cut & fold",
@@ -6137,8 +6137,8 @@
       "id": "hard-candy",
       "label": "Hard Candy Production",
       "slug": "hard-candy",
-      "color": "#0D6B5E",
-      "accentColor": "#14B8A6",
+      "color": "#B91C1C",
+      "accentColor": "#EF4444",
       "description": "",
       "lines": [
         {
@@ -6621,7 +6621,7 @@
               "machineNumber": "HC-L001-M13",
               "model": "SEW-115",
               "orderInLine": 13,
-              "name": "Rope Sizer (4 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy/toffee rope diameter for uniform thickness before forming or cutting.",
               "description": "Horizontal 4-stage rope sizer with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors; bearings for low maintenance.",
               "image": "assets/STARMER/_plated/HARD CANDY/Chain Die Candy Line 450kg_hr_/Rope Sizer.jpg",
@@ -6650,18 +6650,18 @@
                 {
                   "id": "HC-L001-M13-D01",
                   "partNumber": "HC-L001-M13-D01",
-                  "name": "Rope Sizer (4 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "HC-L001-M13-P01",
                   "partNumber": "HC-L001-M13-P01",
-                  "name": "Rope Sizer (4 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -7507,7 +7507,7 @@
               "machineNumber": "HC-L002-M15",
               "model": "SEW-215",
               "orderInLine": 15,
-              "name": "Rope Sizer (5 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy/toffee rope diameter through five sizing stages for uniform thickness.",
               "description": "Horizontal 5-stage rope sizer (4 horizontal + 1 vertical) with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors.",
               "image": "assets/STARMER/_plated/HARD CANDY/Complete Candy Line 1000kg_hr/Rope Sizer.jpg",
@@ -7537,18 +7537,18 @@
                 {
                   "id": "HC-L002-M15-D01",
                   "partNumber": "HC-L002-M15-D01",
-                  "name": "Rope Sizer (5 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "HC-L002-M15-P01",
                   "partNumber": "HC-L002-M15-P01",
-                  "name": "Rope Sizer (5 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -8243,7 +8243,7 @@
               "machineNumber": "HC-L003-M11",
               "model": "SEW-115",
               "orderInLine": 11,
-              "name": "Rope Sizer (4 Stages)",
+              "name": "Rope Sizer",
               "function": "The rope sizer is a precision machine used to accurately reduce and calibrate the diameter of the candy and toffee rope produced by the batch roller. It ensures a uniform rope thickness suitable for feeding into the forming or cutting machine, maintaining consistent candy size and weight throughout production.",
               "description": "Horizontal 4-stage rope sizer with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors; bearings used instead of bushes for low maintenance.",
               "image": "assets/STARMER/_plated/HARD CANDY/Complete Candy line 200Kg_Hr/Rope sizer.jpg",
@@ -8272,18 +8272,18 @@
                 {
                   "id": "HC-L003-M11-D01",
                   "partNumber": "HC-L003-M11-D01",
-                  "name": "Rope Sizer (4 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "HC-L003-M11-P01",
                   "partNumber": "HC-L003-M11-P01",
-                  "name": "Rope Sizer (4 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -9007,7 +9007,7 @@
               "machineNumber": "HC-L004-M15",
               "model": "SEW-115",
               "orderInLine": 15,
-              "name": "Rope Sizer (4 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy/toffee rope diameter through four sizing stages for uniform thickness.",
               "description": "Horizontal 4-stage rope sizer with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors; bearings for low maintenance.",
               "image": "assets/STARMER/_plated/HARD CANDY/Complete Candy line 450Kg_Hr/Rope Sizer.jpg",
@@ -9035,18 +9035,18 @@
                 {
                   "id": "HC-L004-M15-D01",
                   "partNumber": "HC-L004-M15-D01",
-                  "name": "Rope Sizer (4 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "HC-L004-M15-P01",
                   "partNumber": "HC-L004-M15-P01",
-                  "name": "Rope Sizer (4 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -9380,8 +9380,8 @@
       "id": "lollipop",
       "label": "Lollipop Production",
       "slug": "lollipop",
-      "color": "#B45309",
-      "accentColor": "#F59E0B",
+      "color": "#6D28D9",
+      "accentColor": "#8B5CF6",
       "description": "",
       "lines": [
         {
@@ -9793,7 +9793,7 @@
               "machineNumber": "LO-L001-M11",
               "model": "SEW-115",
               "orderInLine": 11,
-              "name": "Rope Sizer (4 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy rope diameter through four sizing stages for uniform thickness before forming.",
               "description": "Horizontal 4-stage rope sizer with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors; bearings for low maintenance.",
               "image": "assets/STARMER/_plated/LOLLIPOP/_Flat Lollipop Line_._/Rope Sizer.jpg",
@@ -9821,18 +9821,18 @@
                 {
                   "id": "LO-L001-M11-D01",
                   "partNumber": "LO-L001-M11-D01",
-                  "name": "Rope Sizer (4 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "LO-L001-M11-P01",
                   "partNumber": "LO-L001-M11-P01",
-                  "name": "Rope Sizer (4 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -10331,7 +10331,7 @@
               "machineNumber": "LO-L002-M12",
               "model": "SEW-115",
               "orderInLine": 12,
-              "name": "Rope Sizer (4 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy/toffee rope diameter for uniform thickness before forming or cutting.",
               "description": "Horizontal 4-stage rope sizer with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors; bearings for low maintenance.",
               "image": "assets/STARMER/_plated/LOLLIPOP/Lollipop 200 Kg/Rope Sizer.jpg",
@@ -10359,18 +10359,18 @@
                 {
                   "id": "LO-L002-M12-D01",
                   "partNumber": "LO-L002-M12-D01",
-                  "name": "Rope Sizer (4 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "LO-L002-M12-P01",
                   "partNumber": "LO-L002-M12-P01",
-                  "name": "Rope Sizer (4 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -11074,7 +11074,7 @@
               "machineNumber": "LO-L003-M13",
               "model": "SEW-212",
               "orderInLine": 13,
-              "name": "Rope Sizer (5 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy rope diameter through five sizing stages for uniform thickness before forming.",
               "description": "Horizontal 5-stage rope sizer (4 horizontal + 1 vertical) with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors.",
               "image": "assets/STARMER/_plated/LOLLIPOP/Lollipop Standard Speed Line 450 KG _ HR_/Rope Sizer.jpg",
@@ -11104,18 +11104,18 @@
                 {
                   "id": "LO-L003-M13-D01",
                   "partNumber": "LO-L003-M13-D01",
-                  "name": "Rope Sizer (5 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "LO-L003-M13-P01",
                   "partNumber": "LO-L003-M13-P01",
-                  "name": "Rope Sizer (5 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (5 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },
@@ -11361,8 +11361,8 @@
       "id": "pharma",
       "label": "Pharma (Lozenges)",
       "slug": "pharma",
-      "color": "#1E3A8A",
-      "accentColor": "#3B82F6",
+      "color": "#0F766E",
+      "accentColor": "#14B8A6",
       "description": "",
       "lines": [
         {
@@ -11815,7 +11815,7 @@
               "machineNumber": "PH-L001-M12",
               "model": "SEW-115",
               "orderInLine": 12,
-              "name": "Rope Sizer (4 Stages)",
+              "name": "Rope Sizer",
               "function": "Accurately reduces and calibrates the candy/toffee rope diameter through four sizing stages for uniform thickness.",
               "description": "Horizontal 4-stage rope sizer with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors; bearings for low maintenance.",
               "image": "assets/STARMER/_plated/PHARMA/Complete Pharma ( Lozenges ) 450KG_HR/Rope Sizer.jpg",
@@ -11843,18 +11843,18 @@
                 {
                   "id": "PH-L001-M12-D01",
                   "partNumber": "PH-L001-M12-D01",
-                  "name": "Rope Sizer (4 Stages) Die",
+                  "name": "Rope Sizer Die",
                   "type": "die",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Forming die for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
                 },
                 {
                   "id": "PH-L001-M12-P01",
                   "partNumber": "PH-L001-M12-P01",
-                  "name": "Rope Sizer (4 Stages) Spare Part",
+                  "name": "Rope Sizer Spare Part",
                   "type": "part",
                   "image": "assets/images/coming-soon.svg",
-                  "description": "Spare part for the Rope Sizer (4 Stages). Details coming soon."
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
                 }
               ]
             },

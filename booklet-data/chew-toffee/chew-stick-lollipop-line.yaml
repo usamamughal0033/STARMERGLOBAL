@@ -193,8 +193,8 @@ machines:
   description: >-
     Cut & fold stick wrapper with double reel system, advanced photocell sensor,
     2 HP inverter drive and 2 HP HECO main motor on a heavy-duty industrial frame.
-  # the cut & twist photo was the wrong machine; placeholder until the client supplies one
-  image: assets/images/coming-soon.svg
+  # cut & fold wrapper photo (same machine type as the fudge line wrapper)
+  image: assets/STARMER/_ready/CHEW & TOFFEE/Fudge Complete Line_/Cut & Fold Wrapping Machine.jpg
   specs:
     output: Up to 300 pieces per minute
     wrappingTechnology: Cut & fold

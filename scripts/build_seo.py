@@ -35,7 +35,7 @@ ORG = {
     "email": "info@starmerglobal.com",
     "phones": ["+92 322 6666899", "+92 309 8829999", "+92 306 8996666"],
     "city": "Lahore", "region": "Punjab", "country": "PK",
-    "founded": "1966",
+    "founded": "1960",
 }
 
 # pages
@@ -47,7 +47,7 @@ PAGES = {
         "title": "Candy & Confectionery Machinery Manufacturer | Starmer Global",
         "description": "Starmer Global, Lahore, builds complete hard candy, lollipop, toffee, "
                        "bubble gum and pharma lozenge production lines, machines, dies and "
-                       "spare parts since 1966.",
+                       "spare parts since 1960.",
         "keywords": "confectionery machinery manufacturer, candy making machine, hard candy "
                     "production line, lollipop making machine, toffee production line, bubble "
                     "gum production line, lozenge production line, candy machine Pakistan, "

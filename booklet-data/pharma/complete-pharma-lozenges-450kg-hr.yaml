@@ -204,7 +204,7 @@ machines:
     gearMotor: SEW brand, Germany
     dimension: 4'6" x 2'2" x 7'
     powerLoad: 4.68 hp
-- name: Rope Sizer (4 Stages)
+- name: Rope Sizer
   model: SEW-115
   function: >-
     Accurately reduces and calibrates the candy/toffee rope diameter through four

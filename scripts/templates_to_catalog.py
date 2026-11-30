@@ -57,13 +57,13 @@ def dies_and_parts_for(machine_id, machine_number, machine_name):
         },
     ]
 
-# category names and colours
+# category names and colours (same as the line cards in js/bundle.js CAT_VISUAL)
 CATEGORY_META = {
-    "hard-candy":    {"label": "Hard Candy Production", "color": "#0D6B5E", "accentColor": "#14B8A6"},
-    "lollipop":      {"label": "Lollipop Production",   "color": "#B45309", "accentColor": "#F59E0B"},
-    "bubble-gum":    {"label": "Bubble Gum Production", "color": "#9D174D", "accentColor": "#EC4899"},
-    "chew-toffee":   {"label": "Chew & Toffee Production", "color": "#7C2D12", "accentColor": "#EA580C"},
-    "pharma":        {"label": "Pharma (Lozenges)",     "color": "#1E3A8A", "accentColor": "#3B82F6"},
+    "hard-candy":    {"label": "Hard Candy Production", "color": "#B91C1C", "accentColor": "#EF4444"},
+    "lollipop":      {"label": "Lollipop Production",   "color": "#6D28D9", "accentColor": "#8B5CF6"},
+    "bubble-gum":    {"label": "Bubble Gum Production", "color": "#BE185D", "accentColor": "#EC4899"},
+    "chew-toffee":   {"label": "Chew & Toffee Production", "color": "#92400E", "accentColor": "#D97706"},
+    "pharma":        {"label": "Pharma (Lozenges)",     "color": "#0F766E", "accentColor": "#14B8A6"},
 }
 
 
