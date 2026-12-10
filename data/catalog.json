@@ -2681,6 +2681,660 @@
               ]
             }
           ]
+        },
+        {
+          "id": "BG-L-007",
+          "lineNumber": "BG-L-007",
+          "name": "Chicklet / Shik Bubble Line 250 kg/hr",
+          "productionRate": "250 kg/hr",
+          "description": "A chicklet (shik) bubble gum line covering sugar grinding, gum mixing and heating, extrusion, liquid centre filling, rope sizing, Uniplast forming with rotary die, tunnel cooling, sugar coating in a coating pan and pillow-pack wrapping at 250 kg/hr.",
+          "image": null,
+          "machines": [
+            {
+              "id": "BG-L007-M01",
+              "machineNumber": "BG-L007-M01",
+              "model": "SEW-701",
+              "orderInLine": 1,
+              "name": "Sugar Grinder",
+              "function": "Converts crystal sugar into a fine uniform powder for smooth dough formation, efficient blending with gum base and consistent product texture in bubble gum.",
+              "description": "M.S/S.S 304 grinder with 45-number grinding and 15 hp motor.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Sugar Grinder.jpg",
+              "specs": {
+                "modelNumber": "SEW-701",
+                "storageCapacity": "500 kg",
+                "grinder": "45 Number",
+                "motorPower": "15 hp",
+                "innerBox": "S.S 304",
+                "outerBox": "M.S",
+                "dimension": "4 (w) x 6 (l)",
+                "powerLoad": "15 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M01-D01",
+                  "partNumber": "BG-L007-M01-D01",
+                  "name": "Sugar Grinder Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Sugar Grinder. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M01-P01",
+                  "partNumber": "BG-L007-M01-P01",
+                  "name": "Sugar Grinder Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Sugar Grinder. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M02",
+              "machineNumber": "BG-L007-M02",
+              "model": "SEW-702",
+              "orderInLine": 2,
+              "name": "Heating Cabinet",
+              "function": "Maintains controlled temperature to pre-soften and condition the gum mass, ensuring smooth shaping, uniform elasticity and stable processing.",
+              "description": "Double-jacketed (glass wool) cabinet with M.S outer and S.S 304 inner sheets, 5 trays.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Heating Cabinet.jpg",
+              "specs": {
+                "modelNumber": "SEW-702",
+                "trays": "5",
+                "outerSheets": "M.S",
+                "innerSheets": "S.S 304",
+                "construction": "Double jacketed with glass wool",
+                "heatersAndBlower": "Total load 10 hp",
+                "dimension": "3' x 3' x 6'",
+                "powerLoad": "10 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M02-D01",
+                  "partNumber": "BG-L007-M02-D01",
+                  "name": "Heating Cabinet Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Heating Cabinet. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M02-P01",
+                  "partNumber": "BG-L007-M02-P01",
+                  "name": "Heating Cabinet Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Heating Cabinet. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M03",
+              "machineNumber": "BG-L007-M03",
+              "model": "SEW-112",
+              "orderInLine": 3,
+              "name": "Bubble Gum Mixer",
+              "function": "Blends gum base and ingredients into a homogeneous gum mass suitable for extrusion and shaping.",
+              "description": "Heavy-duty double-jacketed S.S 304 mixer with arms, 20 hp main drive, 6000 W heaters and a tilting discharge system.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Bubble Gum Mixer.jpg",
+              "specs": {
+                "modelNumber": "SEW-112",
+                "capacity": "100 kg in 20 minutes",
+                "pan": "S.S 304, double jacketed",
+                "construction": "Double jacketed with S.S 304",
+                "arms": "S.S 304",
+                "panCover": "S.S 304",
+                "gearMotorMainDrive": "20 hp",
+                "structure": "Heavy duty M.S",
+                "heaters": "Electric heaters 3000 watt x2 = 6000 watt",
+                "controls": "Electric panel with all new features",
+                "weight": "2 ton approx",
+                "tilt": "Tilting system",
+                "dimension": "6' x 8' x 8'",
+                "powerLoad": "28 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M03-D01",
+                  "partNumber": "BG-L007-M03-D01",
+                  "name": "Bubble Gum Mixer Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Bubble Gum Mixer. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M03-P01",
+                  "partNumber": "BG-L007-M03-P01",
+                  "name": "Bubble Gum Mixer Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Bubble Gum Mixer. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M04",
+              "machineNumber": "BG-L007-M04",
+              "model": "SEW-804",
+              "orderInLine": 4,
+              "name": "Rest Table",
+              "function": "For a temporary rest of the gum-base batch coming from the mixer.",
+              "description": "S.S 304 base plate (10 mm) with S.S 201 legs.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Rest Table.jpg",
+              "specs": {
+                "modelNumber": "SEW-804",
+                "basePlateThickness": "10 mm in S.S 304",
+                "legs": "4 Nos in S.S 201",
+                "dimension": "3 ft x 6 ft",
+                "powerLoad": "None"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M04-D01",
+                  "partNumber": "BG-L007-M04-D01",
+                  "name": "Rest Table Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Rest Table. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M04-P01",
+                  "partNumber": "BG-L007-M04-P01",
+                  "name": "Rest Table Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Rest Table. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M05",
+              "machineNumber": "BG-L007-M05",
+              "model": "SEW-815",
+              "orderInLine": 5,
+              "name": "Trolly",
+              "function": "Safely transfers the hot, viscous gum-base mass from the mixer to the extruder, ensuring continuous flow and preventing contamination or handling delays.",
+              "description": "S.S 304 pan on an M.S trolly stand.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Trolly.jpg",
+              "specs": {
+                "modelNumber": "SEW-815",
+                "use": "Moving gum-base mass from mixer to extruder",
+                "length": "3 ft",
+                "width": "3 ft",
+                "pan": "S.S 304",
+                "trollyStand": "M.S",
+                "powerLoad": "None"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M05-D01",
+                  "partNumber": "BG-L007-M05-D01",
+                  "name": "Trolly Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Trolly. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M05-P01",
+                  "partNumber": "BG-L007-M05-P01",
+                  "name": "Trolly Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Trolly. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M06",
+              "machineNumber": "BG-L007-M06",
+              "model": "SEW-113",
+              "orderInLine": 6,
+              "name": "Bubble Gum Extruder",
+              "function": "Shapes the mixed gum mass into a continuous rope of uniform thickness and density for downstream forming.",
+              "description": "Screw extruder on M.S structure with 7.5 hp drive, 10 hp inverter, S.S 304 roll and keef helping-roller system, with 6000 W heaters.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Bubble Gum Extruder.jpg",
+              "specs": {
+                "modelNumber": "SEW-113",
+                "type": "1 rope, 2 worms",
+                "gearMotorDrive": "7.5 hp",
+                "inverter": "10 hp",
+                "structure": "M.S",
+                "roll": "S.S 304",
+                "heaters": "Electric heaters, 6000 watt",
+                "controls": "Electric panel with all new features, helping roller system in keef",
+                "powerLoad": "18 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M06-D01",
+                  "partNumber": "BG-L007-M06-D01",
+                  "name": "Bubble Gum Extruder Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Bubble Gum Extruder. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M06-P01",
+                  "partNumber": "BG-L007-M06-P01",
+                  "name": "Bubble Gum Extruder Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Bubble Gum Extruder. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M07",
+              "machineNumber": "BG-L007-M07",
+              "model": "SEW-110",
+              "orderInLine": 7,
+              "name": "Liquid Filling Pump",
+              "function": "Precision dosing system that injects liquid filling (fruit syrup, chocolate, cream or jam) into the core of the candy rope during forming.",
+              "description": "Double-jacketed S.S 304 keef with food-grade rod, flexible pipe, 2 hp drive, 1000 W heater and 2 HP inverter with overflow recycle.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Liquid Filling Pump.jpg",
+              "specs": {
+                "modelNumber": "SEW-110",
+                "filling": "Chocolate and liquid",
+                "keef": "S.S 304, double jacketed",
+                "rod": "S.S 304 (food grade, heat proof)",
+                "pipe": "Flexible, food grade",
+                "gearMotorMainDrive": "2 hp",
+                "stand": "M.S",
+                "heater": "1000 watt, 1 No",
+                "inverter": "2 HP",
+                "extra": "Overflow system to recycle liquid/chocolate",
+                "powerLoad": "3.2 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M07-D01",
+                  "partNumber": "BG-L007-M07-D01",
+                  "name": "Liquid Filling Pump Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Liquid Filling Pump. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M07-P01",
+                  "partNumber": "BG-L007-M07-P01",
+                  "name": "Liquid Filling Pump Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Liquid Filling Pump. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M08",
+              "machineNumber": "BG-L007-M08",
+              "model": "SEW-212",
+              "orderInLine": 8,
+              "name": "Rope Sizer",
+              "function": "Accurately reduces and calibrates the candy rope diameter through five sizing stages for uniform thickness before forming.",
+              "description": "Horizontal 5-stage rope sizer (4 horizontal + 1 vertical) with S.S 304 roller pairs, brass rope guide, digital inverter and SEW (Germany) gear motors.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Rope Sizer.jpg",
+              "specs": {
+                "modelNumber": "SEW-212",
+                "sizerModel": "Horizontal, 5 stages (4 horizontal + 1 vertical)",
+                "firstPair": "S.S 304, 37 mm",
+                "secondPair": "S.S 304, 32 mm",
+                "thirdPair": "S.S 304, 27 mm",
+                "fourthPair": "S.S 304, 22 mm",
+                "fifthPair": "S.S 304, 17 mm",
+                "electricPanel": "S.S 201",
+                "sizerPlates": "S.S 304",
+                "sideSheets": "S.S 201",
+                "ropeGuide": "Brass",
+                "inverter": "INVENT (new brand), 3 hp",
+                "gearMotors": "SEW brand, Germany, 3 hp",
+                "heatControllers": "Digital, 2 Nos",
+                "heaters": "500 watt x 4 = 2 kw",
+                "safety": "Emergency break to stop equipment, emergency switch to off equipment, electric breakers",
+                "electricComponents": "Brand new",
+                "bearings": "Used instead of bushes",
+                "dimension": "4'6\" x 3' x 5'6\" (H x W x L)",
+                "powerLoad": "5.68 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M08-D01",
+                  "partNumber": "BG-L007-M08-D01",
+                  "name": "Rope Sizer Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Rope Sizer. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M08-P01",
+                  "partNumber": "BG-L007-M08-P01",
+                  "name": "Rope Sizer Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Rope Sizer. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M09",
+              "machineNumber": "BG-L007-M09",
+              "model": "SEW-808",
+              "orderInLine": 9,
+              "name": "Rest Conveyor",
+              "function": "Provides a controlled resting time for the centre-filled bubble so the filling settles evenly and seal strength develops, preventing leakage, deformation or bursting.",
+              "description": "Food-grade single-belt conveyor with S.S 304 top cover, thermopore insulation, 3 cooling fans, 2 hp drive and variable inverter on an M.S frame.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Rest Conveyor For Bubble Line.jpg",
+              "specs": {
+                "modelNumber": "SEW-808",
+                "width": "3 ft",
+                "length": "20 ft",
+                "belt": "Single belt, food-grade material",
+                "cover": "S.S 304 top cover",
+                "insulation": "Insulated with thermopore",
+                "gearMotorMainDrive": "2 hp",
+                "fans": "3 Nos (for cooling)",
+                "inverter": "Variable, for speed control",
+                "frame": "M.S",
+                "powerLoad": "2 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M09-D01",
+                  "partNumber": "BG-L007-M09-D01",
+                  "name": "Rest Conveyor Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Rest Conveyor. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M09-P01",
+                  "partNumber": "BG-L007-M09-P01",
+                  "name": "Rest Conveyor Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Rest Conveyor. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M10",
+              "machineNumber": "BG-L007-M10",
+              "model": "SEW-116",
+              "orderInLine": 10,
+              "name": "Uniplast Forming Machine",
+              "function": "Continuous forming machine for seamless sweets with or without centre filling; forms hard-boiled, liquid/powder-filled candies, toffees, chewy candies, chewing gum and bubble gum with high depth thickness.",
+              "description": "High-carbon-steel forged gears with bearing-steel CAMS and S.G iron reverse cams, 5 hp drive and INVENT inverter; adjustable filling up to 12%.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Uniplast 160-A.jpg",
+              "specs": {
+                "modelNumber": "SEW-116",
+                "mainDrive": "5 hp motor",
+                "inverter": "5 hp (INVENT brand)",
+                "production": "Up to 300 kg/hr",
+                "cams": "Bearing steel grade",
+                "reverseCams": "S.G iron",
+                "gears": "High carbon steel, forged",
+                "speed": "Up to 2200 pieces/min",
+                "filling": "Up to 12% of candy",
+                "controls": "Electric panel with all new features",
+                "dimension": "6.5' x 4.5' x 3.5'",
+                "powerLoad": "5 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M10-D01",
+                  "partNumber": "BG-L007-M10-D01",
+                  "name": "Uniplast Forming Machine Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Uniplast Forming Machine. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M10-P01",
+                  "partNumber": "BG-L007-M10-P01",
+                  "name": "Uniplast Forming Machine Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Uniplast Forming Machine. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M11",
+              "machineNumber": "BG-L007-M11",
+              "model": "SEW-117",
+              "orderInLine": 11,
+              "name": "Rotary Die with Cutting Rings",
+              "function": "Precision rotary forming die that shapes hard-boiled, toffee, eclair and filled candies; built for durable, high-accuracy, seamless forming.",
+              "description": "Forged M.S/EN-grade cutting ring (tooth pitch 1.5-2.5 mm) and 45 HRC punch, cast iron die parts and brass-cast outer ring.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Rotary Die.jpg",
+              "specs": {
+                "modelNumber": "SEW-117",
+                "cuttingRing": "Forged M.S (tooth pitch 1.5-2.5 mm)",
+                "punch": "Grade 1045, hardness up to 45 HRC",
+                "block": "High quality M.S",
+                "guidePins": "Carbon steel",
+                "dieParts": "Cast iron grade",
+                "outerRing": "Brass casting (for rope cutting)",
+                "dimension": "18\" x 18\" x 5\"",
+                "powerLoad": "None"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M11-D01",
+                  "partNumber": "BG-L007-M11-D01",
+                  "name": "Rotary Die with Cutting Rings Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Rotary Die with Cutting Rings. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M11-P01",
+                  "partNumber": "BG-L007-M11-P01",
+                  "name": "Rotary Die with Cutting Rings Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Rotary Die with Cutting Rings. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M12",
+              "machineNumber": "BG-L007-M12",
+              "model": "SEW-118",
+              "orderInLine": 12,
+              "name": "Die Stand",
+              "function": "Makes die changing and fitting easier and more efficient.",
+              "description": "M.S frame with movement wheels, casting die-caplene and die up/down screw.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Die Stand.jpg",
+              "specs": {
+                "modelNumber": "SEW-118",
+                "mainFrame": "M.S",
+                "movement": "Wheels for movement",
+                "dieCaplene": "Casting material",
+                "adjustment": "Screw for die up/down",
+                "dimension": "5.5 ft x 5 ft",
+                "powerLoad": "None"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M12-D01",
+                  "partNumber": "BG-L007-M12-D01",
+                  "name": "Die Stand Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Die Stand. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M12-P01",
+                  "partNumber": "BG-L007-M12-P01",
+                  "name": "Die Stand Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Die Stand. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M13",
+              "machineNumber": "BG-L007-M13",
+              "model": "SEW-121",
+              "orderInLine": 13,
+              "name": "Cooling Tunnel (3 Stages)",
+              "function": "Rapidly and uniformly reduces the temperature of freshly formed product for dimensional stability and hardness before cutting, wrapping or packaging.",
+              "description": "Three-stage tunnel with S.S 304 mesh-wire steps, S.S 201 covers, thermopore insulation, S.S 304 5 mm rods and SEW gear motor; with 5 ton AC.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Close body Cooling Tunnel _ 3 Stages Cooling Conveyor .jpg",
+              "specs": {
+                "modelNumber": "SEW-121",
+                "length": "10 ft",
+                "width": "3 ft",
+                "stages": "3 stages",
+                "cooling": "With 5 ton AC",
+                "meshWire": "S.S 304 grade (3 steps)",
+                "sideSheets": "Outer and inner in S.S 201",
+                "covers": "S.S 201",
+                "insulation": "Double jacketed with thermopore",
+                "rods": "S.S 304, 5 mm thickness",
+                "chain": "M.S, 40 No",
+                "gearMotor": "3 hp (1 hp each, 3 nos), SEW brand",
+                "inverter": "New brand, variable speed",
+                "dimension": "3 ft x 16 ft",
+                "powerLoad": "3 hp"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M13-D01",
+                  "partNumber": "BG-L007-M13-D01",
+                  "name": "Cooling Tunnel (3 Stages) Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Cooling Tunnel (3 Stages). Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M13-P01",
+                  "partNumber": "BG-L007-M13-P01",
+                  "name": "Cooling Tunnel (3 Stages) Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Cooling Tunnel (3 Stages). Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M14",
+              "machineNumber": "BG-L007-M14",
+              "model": "SEW-122",
+              "orderInLine": 14,
+              "name": "AC Unit (10 Ton)",
+              "function": "Floor-standing air-conditioning unit (10 ton) for cooling the conveyor section and accessories.",
+              "description": "Indoor unit with copper-tube evaporator and high-velocity blower; Bitzer outdoor condensing unit with scroll compressor and full AC accessories.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Ac Unit.jpg",
+              "specs": {
+                "modelNumber": "SEW-122",
+                "capacity": "10 Ton",
+                "type": "Floor standing",
+                "evaporator": "Brand new copper tube, aluminium fins (Breez)",
+                "expansionValve": "Emerson TCLE",
+                "outdoorUnit": "Bitzer, high-density condensing coil",
+                "compressor": "Copeland scroll, 3 phase 440V/50Hz",
+                "safety": "Danfoss dual high/low-pressure switch",
+                "refrigerant": "R-22 (Honeywell, USA)",
+                "inverter": "INVT",
+                "panelBox": "12\" x 24\""
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M14-D01",
+                  "partNumber": "BG-L007-M14-D01",
+                  "name": "AC Unit (10 Ton) Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the AC Unit (10 Ton). Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M14-P01",
+                  "partNumber": "BG-L007-M14-P01",
+                  "name": "AC Unit (10 Ton) Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the AC Unit (10 Ton). Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M15",
+              "machineNumber": "BG-L007-M15",
+              "model": "SEW-823",
+              "orderInLine": 15,
+              "name": "Coating Pan",
+              "function": "Coats and polishes the gum with sugar or chocolate in various shapes (spherical, ellipse, watermelon, dinosaur egg, flagon), giving a smooth, distinct finished coating.",
+              "description": "S.S 304 pan with 1.5 kW drive, 100-number drive gear, 0.5 kW blower on a heavy-duty M.S structure.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Ball Gum Complete line_/Coating Pan.jpg",
+              "specs": {
+                "modelNumber": "SEW-823",
+                "function": "All types of bubble gums",
+                "panMaterial": "Stainless steel 304",
+                "driveMotor": "1.5 kW",
+                "driveGear": "100 number",
+                "blowerMotor": "0.5 kW",
+                "capacity": "100 kg",
+                "controls": "Control panel with all new features",
+                "structure": "Heavy-duty M.S structure"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M15-D01",
+                  "partNumber": "BG-L007-M15-D01",
+                  "name": "Coating Pan Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Coating Pan. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M15-P01",
+                  "partNumber": "BG-L007-M15-P01",
+                  "name": "Coating Pan Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Coating Pan. Details coming soon."
+                }
+              ]
+            },
+            {
+              "id": "BG-L007-M16",
+              "machineNumber": "BG-L007-M16",
+              "model": "SEW-123",
+              "orderInLine": 16,
+              "name": "Wrapping Machine",
+              "function": "High-performance pillow-pack wrapper for filled or un-filled candies and bubblegums at up to 800 pieces per minute, with high-quality fin seal.",
+              "description": "Photo-electric-eye pillow wrapper with inverter, 2 H.P 3-phase and ½ H.P motors, 3.2 kW heaters.",
+              "image": "assets/STARMER/_plated/BUBBLE GUM/Centre Filled Bubble 300kg_hr/Pillow pack Wrapping Machine.jpg",
+              "specs": {
+                "modelNumber": "SEW-123",
+                "output": "Up to 800 pcs/min (candy); up to 600 pcs/min (bubble)",
+                "electricMotors": "(1) 2 H.P / 3-phase, (2) ½ H.P",
+                "electricHeaters": "3.2 kW",
+                "standardEquipment": "Photo-electric eye & inverter",
+                "dimensions": "2,335 x 900 x 1,715 mm (L x W x H)",
+                "weight": "750 kg",
+                "reel": "Max outer dia 280 mm / core dia 70 mm"
+              },
+              "diesAndParts": [
+                {
+                  "id": "BG-L007-M16-D01",
+                  "partNumber": "BG-L007-M16-D01",
+                  "name": "Wrapping Machine Die",
+                  "type": "die",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Forming die for the Wrapping Machine. Details coming soon."
+                },
+                {
+                  "id": "BG-L007-M16-P01",
+                  "partNumber": "BG-L007-M16-P01",
+                  "name": "Wrapping Machine Spare Part",
+                  "type": "part",
+                  "image": "assets/images/coming-soon.svg",
+                  "description": "Spare part for the Wrapping Machine. Details coming soon."
+                }
+              ]
+            }
+          ]
         }
       ]
     },

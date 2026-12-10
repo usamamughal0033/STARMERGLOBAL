@@ -594,7 +594,7 @@ const CAT_VISUAL = {
     </svg>`
   },
   'bubble-gum': {
-    rate: '300 – 600 kg/hr',
+    rate: '250 – 600 kg/hr',
     tagline: 'Ball, Bazooka & Centre-Filled Gum',
     bg: 'linear-gradient(135deg,#EC4899 0%,#BE185D 100%)',
     icon: `<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
