@@ -104,6 +104,18 @@ PAGES = {
                     "custom die manufacturing",
         "priority": "0.7", "changefreq": "yearly",
     },
+    # country landing pages (linked from the footer under "Markets we serve")
+    "confectionery-machinery-kenya.html": {
+        "path": "/confectionery-machinery-kenya.html",
+        "title": "Confectionery Machinery Supplier in Kenya | Starmer Global",
+        "description": "Hard candy, lollipop, toffee and bubble gum production lines, machines, "
+                       "dies and spare parts for confectionery manufacturers in Kenya. Request "
+                       "a quote today.",
+        "keywords": "confectionery machinery Kenya, candy making machine Kenya, lollipop "
+                    "machine Kenya, hard candy production line Kenya, sweets factory machines "
+                    "Nairobi, confectionery equipment supplier Kenya",
+        "priority": "0.8", "changefreq": "monthly",
+    },
     # line.html and product.html change these to the line / machine name in the browser
     "line.html": {
         "path": "/line.html",
