@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>tailwind.config={theme:{extend:{colors:{primary:'#1A3A5C',accent:'#2E7CC6','text-main':'#334155'},fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#1A3A5C',accent:'#2E7CC6','text-main':'#334155'},fontFamily:{sans:['Inter','system-ui','sans-serif']},textColor:{accent:'#1F66A8'},backgroundColor:{accent:'#2874BA'}}}}</script>
   <link rel="stylesheet" href="css/style.css"/>
 </head>
 <body data-page="dies" class="font-sans text-text-main bg-white">
@@ -88,7 +88,7 @@
 
   <main class="pt-20 pb-20">
     <div class="max-w-7xl mx-auto px-6">
-      <nav class="flex items-center gap-2 text-sm text-slate-400 mb-8">
+      <nav class="flex items-center gap-2 text-sm text-slate-500 mb-8">
         <a href="index.html" class="hover:text-accent">Home</a>
         <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
         <span class="text-slate-600 font-medium">Dies &amp; Spare Parts</span>
@@ -135,7 +135,7 @@
             <h1 class="text-3xl font-extrabold text-primary leading-tight">Dies &amp; Spare Parts</h1>
             <div class="mx-auto mt-3 h-1 w-16 rounded-full" style="background:linear-gradient(90deg,#1A3A5C,#2E7CC6)"></div>
             <p class="text-slate-500 text-sm mt-3 max-w-lg mx-auto">Precision dies, molds and original spare parts engineered for every Starmer production line.</p>
-            <span id="dies-count" class="inline-block text-xs font-medium text-slate-400 mt-3"></span>
+            <span id="dies-count" class="inline-block text-xs font-medium text-slate-500 mt-3"></span>
           </div>
           <div id="dies-grid" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-5">
             <div class="skeleton h-56 rounded-2xl"></div>

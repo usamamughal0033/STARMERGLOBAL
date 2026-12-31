@@ -15,6 +15,8 @@ from pathlib import Path
 
 from PIL import Image, ImageFilter
 
+from small_images import make
+
 PLATE = Path("assets/images/nameplate.png")
 READY = Path("assets/STARMER/_ready")
 
@@ -49,6 +51,7 @@ def apply(img_path: Path, out_path: Path) -> bool:
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out.convert("RGB").save(out_path, quality=92, subsampling=0)
+    make(out_path)  # small copy for the cards
     return True
 
 

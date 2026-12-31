@@ -37,7 +37,7 @@ publish them (see "Making changes" below).
 | `js/catalog-data.js` | Catalog data used by the pages (generated, don't edit) |
 | `data/catalog.json` | Same catalog as JSON (generated, don't edit) |
 | `assets/images/` | Category, gallery, line and page images |
-| `assets/STARMER/_plated/` | Machine photos |
+| `assets/STARMER/_plated/` | Machine photos. `name.small.webp` is the small copy for the cards: after changing a photo run `python scripts/small_images.py` |
 | `assets/videos/` | Home page videos |
 | `booklet-data/` | Machine data, one YAML file per production line |
 | `admin-local/`, `server.js` | Small admin panel that runs on your own computer |

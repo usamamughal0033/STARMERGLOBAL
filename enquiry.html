@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>tailwind.config={theme:{extend:{colors:{primary:'#1A3A5C',accent:'#2E7CC6','text-main':'#334155'},fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#1A3A5C',accent:'#2E7CC6','text-main':'#334155'},fontFamily:{sans:['Inter','system-ui','sans-serif']},textColor:{accent:'#1F66A8'},backgroundColor:{accent:'#2874BA'}}}}</script>
   <link rel="stylesheet" href="css/style.css"/>
   <script>
     // Forminit form url (same on all the form pages)
@@ -106,8 +106,8 @@
       <form id="enquiry-form" novalidate>
         <!-- 1. Category -->
         <div class="mb-8">
-          <h2 class="text-lg font-bold text-slate-700 mb-1">1. What would you like to produce? <span class="text-red-500">*</span></h2>
-          <p class="text-sm text-slate-400 mb-4">Choose a product category. Pick "Not sure yet" if you need general advice.</p>
+          <h2 class="text-lg font-bold text-slate-700 mb-1">1. What would you like to produce? <span class="text-red-600">*</span></h2>
+          <p class="text-sm text-slate-500 mb-4">Choose a product category. Pick "Not sure yet" if you need general advice.</p>
           <div id="enquiry-cats" class="form-field grid grid-cols-2 sm:grid-cols-3 gap-3"><!-- populated by JS --></div>
         </div>
 
@@ -138,7 +138,7 @@
             </div>
           </div>
           <div class="form-field">
-            <label class="block text-sm font-semibold text-slate-700 mb-1.5">Tell us about your project <span class="text-red-500">*</span></label>
+            <label class="block text-sm font-semibold text-slate-700 mb-1.5">Tell us about your project <span class="text-red-600">*</span></label>
             <textarea name="notes" rows="5" placeholder="Products and shapes you want to make, packaging, factory space, timeline, or any questions..."
               class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent bg-white resize-y"></textarea>
           </div>
@@ -149,7 +149,7 @@
           <h2 class="text-lg font-bold text-slate-700 mb-5">3. Your contact details</h2>
           <div class="grid sm:grid-cols-2 gap-5 mb-6">
             <div class="form-field">
-              <label class="block text-sm font-semibold text-slate-700 mb-1.5">Contact Person <span class="text-red-500">*</span></label>
+              <label class="block text-sm font-semibold text-slate-700 mb-1.5">Contact Person <span class="text-red-600">*</span></label>
               <input name="contact" type="text" placeholder="John Smith"
                 class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent bg-white"/>
             </div>
@@ -159,7 +159,7 @@
                 class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent bg-white"/>
             </div>
             <div class="form-field">
-              <label class="block text-sm font-semibold text-slate-700 mb-1.5">Email Address <span class="text-red-500">*</span></label>
+              <label class="block text-sm font-semibold text-slate-700 mb-1.5">Email Address <span class="text-red-600">*</span></label>
               <input name="email" type="email" placeholder="john@acmecandy.com"
                 class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent bg-white"/>
             </div>
@@ -169,7 +169,7 @@
                 class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent bg-white"/>
             </div>
             <div class="form-field sm:col-span-2">
-              <label class="block text-sm font-semibold text-slate-700 mb-1.5">Country <span class="text-red-500">*</span></label>
+              <label class="block text-sm font-semibold text-slate-700 mb-1.5">Country <span class="text-red-600">*</span></label>
               <input name="country" type="text" placeholder="United Kingdom"
                 class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent bg-white"/>
             </div>
@@ -183,7 +183,7 @@
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               Send Enquiry
             </button>
-            <p class="text-xs text-slate-400 max-w-sm">Already know which machines you need? <a href="catalog.html" class="text-accent font-semibold hover:underline">Build a quote list</a> instead.</p>
+            <p class="text-xs text-slate-500 max-w-sm">Already know which machines you need? <a href="catalog.html" class="text-accent font-semibold hover:underline">Build a quote list</a> instead.</p>
           </div>
         </div>
       </form>

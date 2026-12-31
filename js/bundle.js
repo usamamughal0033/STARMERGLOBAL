@@ -156,6 +156,17 @@ function getImageSrc(imagePath, fallbackColor, label, type) {
   return pool[_simpleHash(label || type || 'x') % pool.length];
 }
 
+// cards use the small copy of a picture (scripts/small_images.py), the product page the big one
+function smallImage(src) {
+  return src && /^assets\/(STARMER\/_plated|images\/gallery)\//.test(src) ? src.replace(/\.(jpe?g|png)$/i, '.small.webp#.$1') : src;
+}
+function getCardImage(...args) { return smallImage(getImageSrc(...args)); }
+// no small copy there: show the big picture
+document.addEventListener('error', e => {
+  const m = e.target.tagName === 'IMG' && (e.target.getAttribute('src') || '').match(/^(.*)\.small\.webp#(\.\w+)$/);
+  if (m) { e.stopPropagation(); e.target.src = m[1] + m[2]; }
+}, true);
+
 // category gallery (3 images, middle one big, moves every 3s)
 const GALLERY_MS = 3000;
 const GALLERY_BASE = 'assets/images/gallery/';
@@ -206,7 +217,7 @@ const CATEGORY_GALLERY = {
 
 function galleryItems(cat) {
   return (CATEGORY_GALLERY[cat.id] || []).map(([file, name]) => ({
-    src: `${GALLERY_BASE}${cat.id}/${file}`, name,
+    src: smallImage(`${GALLERY_BASE}${cat.id}/${file}`), name,
   }));
 }
 
@@ -475,7 +486,7 @@ function resultHref(result) {
 }
 
 function renderSearchDropdown(results, dropdown) {
-  if (!results.length) { dropdown.innerHTML = `<div class="px-4 py-3 text-sm text-slate-400">No results found.</div>`; return; }
+  if (!results.length) { dropdown.innerHTML = `<div class="px-4 py-3 text-sm text-slate-500">No results found.</div>`; return; }
   dropdown.innerHTML = results.map(r => {
     const typeLabel = r.type === 'line' ? 'Line' : r.type === 'machine' ? 'Machine' : 'Die / Part';
     const num = r.item.lineNumber || r.item.machineNumber || r.item.partNumber || r.item.id;
@@ -967,7 +978,7 @@ function initCatalogPage(catalog) {
         <div class="line-card-body">
           <div class="font-mono text-xs text-blue-600 font-bold mb-0.5">${l.lineNumber || ''}</div>
           <div class="font-bold text-slate-800 text-sm leading-snug mb-1">${l.name}</div>
-          <div class="flex items-center gap-1 text-xs text-slate-400">
+          <div class="flex items-center gap-1 text-xs text-slate-500">
             <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
             ${l.machines?.length || 0} machines in line
           </div>
@@ -1086,7 +1097,7 @@ function initCatalogPage(catalog) {
 }
 
 function buildMachineCard(machine, cat) {
-  const img = getImageSrc(machine.image, cat?.color, machine.machineNumber, 'machine');
+  const img = getCardImage(machine.image, cat?.color, machine.machineNumber, 'machine');
   const inCart = !!getCartItem(machine.id);
   return `<article class="product-card border border-slate-200 rounded-2xl overflow-hidden bg-white">
     <a href="product.html?id=${machine.id}">
@@ -1191,7 +1202,7 @@ function buildLineFlow(mount, line, cat) {
 
   const chip = m => `
     <a class="flow-chip" href="product.html?id=${m.id}" title="${m.name}">
-      <span class="flow-chip__img"><img src="${getImageSrc(m.image, c, m.machineNumber, 'machine')}"
+      <span class="flow-chip__img"><img src="${getCardImage(m.image, c, m.machineNumber, 'machine')}"
         alt="${m.name}" loading="lazy"/></span>
       <span class="flow-chip__name">${m.name}</span>
     </a>`;
@@ -1385,7 +1396,7 @@ function renderPipeline(catalog, line, cat) {
   if (!track) return;
   const machines = getMachinesByLine(catalog, line.id);
   track.innerHTML = machines.map((m, i) => {
-    const img = getImageSrc(m.image, cat?.color, m.machineNumber, 'machine');
+    const img = getCardImage(m.image, cat?.color, m.machineNumber, 'machine');
     const inCart = !!getCartItem(m.id);
     const arrow = i < machines.length - 1 ? `<div class="pipeline-arrow"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></div>` : '';
     return `<div class="pipeline-machine-card${inCart ? ' in-cart' : ''}" style="--i:${Math.min(i, 8)}">
@@ -1677,7 +1688,7 @@ function buildCompareUI(catalog, machine) {
   }
 
   function imageCell(m) {
-    const img = getImageSrc(m.image, category.color, m.machineNumber, 'machine');
+    const img = getCardImage(m.image, category.color, m.machineNumber, 'machine');
     return `<div class="rounded-xl overflow-hidden bg-white aspect-[4/3] ring-1 ring-slate-200"><img src="${img}" alt="${m.name}" class="w-full h-full object-contain" loading="lazy"/></div>`;
   }
 
@@ -1685,7 +1696,7 @@ function buildCompareUI(catalog, machine) {
     return `
       <div class="font-mono text-[11px] font-bold ${isCurrent ? 'text-blue-600' : 'text-slate-500'}">${m.machineNumber || ''}${m.model ? ' · ' + m.model : ''}</div>
       <div class="font-bold text-primary leading-tight text-sm mt-0.5">${m.name}${isCurrent ? ' <span class="text-[10px] font-semibold text-blue-600 bg-blue-50 px-1.5 py-0.5 rounded align-middle whitespace-nowrap">This machine</span>' : ''}</div>
-      <div class="text-[11px] text-slate-400">${m.lineName || ''}</div>`;
+      <div class="text-[11px] text-slate-500">${m.lineName || ''}</div>`;
   }
 
   function quoteBtn(m) {
@@ -1717,7 +1728,7 @@ function buildCompareUI(catalog, machine) {
         <div class="flex items-center justify-between gap-3 mb-5 flex-wrap">
           <div>
             <h2 class="text-lg font-extrabold text-primary">Compare Machines</h2>
-            <p class="text-xs text-slate-400">Same-type ${category.label} machines. Differing values are highlighted.</p>
+            <p class="text-xs text-slate-500">Same-type ${category.label} machines. Differing values are highlighted.</p>
           </div>
           <button id="compare-close" type="button"
             class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 border border-slate-300 px-4 py-2 rounded-xl hover:bg-slate-50 transition-colors">
@@ -1741,10 +1752,10 @@ function buildCompareUI(catalog, machine) {
             </div>
             <!-- images -->
             <div class="p-4 flex flex-col items-center justify-center text-center">
-              <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-100 text-slate-400 mb-2">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-100 text-slate-500 mb-2">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4M16 17H4m0 0l4 4m-4-4l4-4"/></svg>
               </span>
-              <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wide leading-tight">Side&nbsp;by&nbsp;side</span>
+              <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wide leading-tight">Side&nbsp;by&nbsp;side</span>
             </div>
             <div class="p-4 pr-5">${imageCell(machine)}</div>
             <div class="p-4 pl-5 ${dl}">${imageCell(cand)}</div>
@@ -1771,7 +1782,7 @@ function buildCompareUI(catalog, machine) {
 }
 
 function buildDiePartCard(dp, cat) {
-  const img = getImageSrc(dp.image, cat?.color, dp.partNumber, 'die-part');
+  const img = getCardImage(dp.image, cat?.color, dp.partNumber, 'die-part');
   return `<article class="border border-slate-200 rounded-xl overflow-hidden bg-white hover:shadow-md transition-shadow">
     <div class="h-44 overflow-hidden bg-white flex items-center justify-center p-3"><img src="${img}" alt="${dp.name}" class="w-full h-full object-contain" loading="lazy"/></div>
     <div class="p-4">
@@ -1826,10 +1837,10 @@ function initDiesPage(catalog) {
     if (activeType !== 'all') items = items.filter(d => d.type === activeType);
     if (searchQ) { const q = searchQ.toLowerCase(); items = items.filter(d => d.id.toLowerCase().includes(q) || d.partNumber.toLowerCase().includes(q) || d.name.toLowerCase().includes(q) || (d.machineName||'').toLowerCase().includes(q)); }
     if (countEl) countEl.textContent = `${items.length} item${items.length !== 1 ? 's' : ''}`;
-    if (!items.length) { grid.innerHTML = `<div class="col-span-full text-center py-16 text-slate-400">No dies or parts found.</div>`; return; }
+    if (!items.length) { grid.innerHTML = `<div class="col-span-full text-center py-16 text-slate-500">No dies or parts found.</div>`; return; }
     grid.innerHTML = items.map(dp => {
       const cat = getCategoryById(catalog, dp.categoryId);
-      const img = getImageSrc(dp.image, cat?.color, dp.partNumber, 'die-part');
+      const img = getCardImage(dp.image, cat?.color, dp.partNumber, 'die-part');
       return `<article class="product-card border border-slate-200 rounded-2xl overflow-hidden bg-white">
         <div class="h-52 overflow-hidden bg-white flex items-center justify-center p-3"><img src="${img}" alt="${dp.name}" class="w-full h-full object-contain" loading="lazy"/></div>
         <div class="p-5">
@@ -1877,7 +1888,7 @@ function runSearch(catalog, q) {
     const href = r.type === 'line' ? `line.html?id=${r.item.id}` : `product.html?id=${r.item.id}`;
     const num = r.item.lineNumber || r.item.machineNumber || r.item.partNumber || r.item.id;
     const typeLabel = r.type === 'line' ? 'Production Line' : r.type === 'machine' ? 'Machine' : 'Die / Part';
-    const img = getImageSrc(r.item.image, cat?.color, num, r.type);
+    const img = getCardImage(r.item.image, cat?.color, num, r.type);
     return `<article class="product-card border border-slate-200 rounded-2xl overflow-hidden bg-white">
       <a href="${href}"><div class="h-40 overflow-hidden bg-white"><img src="${img}" alt="${r.item.name}" class="w-full h-full object-contain p-2" loading="lazy"/></div></a>
       <div class="p-5">
@@ -1886,7 +1897,7 @@ function runSearch(catalog, q) {
           <span class="result-type type-${r.type === 'die-part' ? 'die-part' : r.type}">${typeLabel}</span>
         </div>
         <h3 class="font-bold text-slate-800 text-sm mb-1 leading-snug">${r.item.name}</h3>
-        <p class="text-xs text-slate-400 mb-3">${cat?.label || ''}</p>
+        <p class="text-xs text-slate-500 mb-3">${cat?.label || ''}</p>
         <a href="${href}" class="text-xs font-semibold text-blue-700 border border-blue-600 px-3 py-1.5 rounded-lg hover:bg-blue-700 hover:text-white transition-colors">View Details</a>
       </div>
     </article>`;
