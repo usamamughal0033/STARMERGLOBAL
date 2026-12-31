@@ -546,11 +546,11 @@ function initHomePage(catalog) {
 
 // category photos
 const CAT_IMAGES = {
-  'hard-candy':  'assets/images/categories/hard-candy-render2.jpg',
-  'lollipop':    'assets/images/categories/lollipop-render.jpg',
-  'chew-toffee': 'assets/images/categories/chew-toffee-render.jpg',
-  'bubble-gum':  'assets/images/categories/bubble-gum-render2.jpg',
-  'pharma':      'assets/images/categories/pharma-render.jpg',
+  'hard-candy':  'assets/images/categories/hard-candy-render2.webp',
+  'lollipop':    'assets/images/categories/lollipop-render.webp',
+  'chew-toffee': 'assets/images/categories/chew-toffee-render.webp',
+  'bubble-gum':  'assets/images/categories/bubble-gum-render2.webp',
+  'pharma':      'assets/images/categories/pharma-render.webp',
 };
 
 const CAT_VISUAL = {
@@ -627,7 +627,7 @@ function buildHomeCategoryCard(cat, i = 0) {
   return `
     <article class="home-cat-card" style="--c:${cat.color};--i:${i}">
       <div class="hcc-media">
-        ${imgUrl ? `<img class="hcc-img" src="${imgUrl}" alt="${cat.label}" loading="lazy" onerror="this.style.display='none'"/>` : ''}
+        ${imgUrl ? `<img class="hcc-img" src="${imgUrl}" alt="${cat.label}" width="1000" height="563" loading="lazy" onerror="this.style.display='none'"/>` : ''}
         <span class="hcc-shine" aria-hidden="true"></span>
         ${vis.rate ? `<span class="hcc-cap">${vis.rate}</span>` : ''}
       </div>

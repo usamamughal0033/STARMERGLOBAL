@@ -966,13 +966,13 @@
 }
 .process-step-body p {
   font-size: 0.73rem;
-  color: rgba(255,255,255,0.53);
+  color: rgba(226,238,252,0.9);
   line-height: 1.57;
 }
 .process-step-details { margin-top: 0.6rem; padding-top: 0.55rem; border-top: 1px solid rgba(255,255,255,0.07); }
 .process-step-details li {
   display: flex; align-items: flex-start; gap: 5px;
-  font-size: 0.68rem; color: rgba(255,255,255,0.4);
+  font-size: 0.68rem; color: rgba(226,238,252,0.9);
   line-height: 1.45; margin-top: 4px;
 }
 .process-step-check { color: #60a5fa; flex-shrink: 0; margin-top: 1px; }
@@ -1049,7 +1049,7 @@
 }
 .home-cat-card .hcc-stat { display: flex; flex-direction: column; }
 .home-cat-card .hcc-n { font-size: 1.15rem; font-weight: 800; color: #13314f; line-height: 1; }
-.home-cat-card .hcc-l { font-size: 0.72rem; color: #8593a3; margin-top: 0.28rem; font-weight: 500; }
+.home-cat-card .hcc-l { font-size: 0.72rem; color: #5b6b7d; margin-top: 0.28rem; font-weight: 500; }
 .home-cat-card .hcc-link {
   display: inline-flex; align-items: center; gap: 0.5rem;
   align-self: flex-start;
